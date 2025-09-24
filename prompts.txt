@@ -1,0 +1,56 @@
+Task1:
+
+    Given a date, formatted "YYYY-MM-DD", provide an algorithm in JavaScript
+    that will traverse an array of objects, with each object in this format: 
+    {"id_a": 4416, "id_b": 14685, "date": "2025-03-17", "value": 24, "color": "GREEN"}, 
+    where I am summing the number of appearances of each color in a specific month 
+    formatted "YYYY-MM".
+
+    For this portion of code, I would like the dates of the solution to be formatted like:
+    {
+    "color_freq_2024_06": { "RED": 0, "BLUE": 0, "GREEN": 0 },
+    "color_freq_2025_03": { "RED": 0, "BLUE": 0, "GREEN": 0 }
+    },
+    instead of 
+    {
+    '2024-06': { RED: 6, BLUE: 3, GREEN: 6 },
+    '2025-03': { RED: 6, BLUE: 7, GREEN: 6 }
+    }
+
+    Instead of this, could I simply edit the solution at the end of function?
+
+
+
+Task 2:
+
+    Given these two files, "references.json" contains an array of object references where each 
+    object has a name and id field. The id field can be either "id_a" or "id_b" and "name" is a 
+    letter. After mapping each of the references to an event from the "event_details.json" file, 
+    where each object event in the array has both "id_a" and "id_b", create a javascript function 
+    to map out a letter, from "references.json" to an event in "event_details.json". I simply want 
+    an array of event objects with their letter appended and only their "id_b" or "id_a" that 
+    the name corresponded to. Here is an example fomat:
+    {
+    "id_b": 1234,
+    "date": "2025-03-03",
+    "value": 1,
+    "color": "RED",
+    "name": "D"
+    }
+
+    Given this new referencedEvents array of objects, each with a name and corresponding id, 
+    write me a function that finds the earliest date among these events and return the name field. 
+    If there are multiple events with the same earliest date found, then use the name that appears 
+    earlier in the alphabet.
+
+    Can this line of code be more efficient and concise?
+
+    I would like to reduce this array of objects to the object with the earliest alphabetical name. 
+    The name could be "A" or even "Ae" where "A" would be first.
+
+    Given this new referencedEvents array of objects, each with a name and corresponding id, 
+    write me a function that finds the minimum value among these events and return the name field. 
+
+    Given this new referencedEvents array of objects, each with a name and corresponding id, 
+    write me a function that filters the events with a value > 25  and return the name fields in an 
+    array.
