@@ -8,4 +8,4 @@ datasets, but the tradeoff allows future functions to operate faster and more ef
 acknowledge edge cases such as color frequency results for multiple months, zero reference to event relationships (empty referencedEvents array), and alphabetical filtering for strings longer than one character. I also included a sample event (commented out) for testing each function during development
 of task 2.
 
-JavaScript file with node.
+JavaScript file with node (node solution.js).
